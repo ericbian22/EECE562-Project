@@ -33,10 +33,11 @@ python exp3_policy.py         # 3. solve the allocation MDP for a grid of tradin
 python exp4_backtest.py       # 4. backtest the policies on 2016-2026
 python exp5_robustness.py     # 5. other split dates, risk settings and the S&P 500 index
 python exp6_belief_grid.py    # 6. MDP on the binned filter probability
+python exp7_checks.py         # 7. checks: one-day rule, value of the true state, bootstrap
 ```
 
-Each script prints its numbers, saves them to `results/`, and writes its figures to
-`figures/`. Experiments 1, 2, 3, 4 and 6 accept `--plot-only` to redraw the figures
+Experiments 1 to 6 print their numbers, save them to `results/`, and write figures to
+`figures/`; experiment 7 only prints. Experiments 1, 2, 3, 4 and 6 accept `--plot-only` to redraw the figures
 from the saved results without recomputing:
 
 ```
@@ -58,7 +59,7 @@ python explore_datasets.py      # compares candidate tickers (SPY, QQQ, IWM, TLT
 | `mdp.py` | Allocation MDP, value iteration and policy iteration |
 | `data.py` | Price download and caching, log returns, train/test split |
 | `plotstyle.py` | Shared figure style |
-| `exp1_synthetic.py` – `exp6_belief_grid.py` | The six experiments |
+| `exp1_synthetic.py` – `exp7_checks.py` | The seven experiments |
 | `data/` | Cached price data |
 | `results/` | Saved numerical results (`.npz`) |
 | `figures/` | Figures produced by the experiments |
